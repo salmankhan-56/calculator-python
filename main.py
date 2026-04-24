@@ -1,2 +1,2 @@
-print("Welcome to calculator-python")
-print("This is the main program file.")
+print("Project: calculator-python")
+print("Main program executed successfully.")
